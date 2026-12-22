@@ -1,0 +1,5 @@
+Restaurant Menu
+===============
+Burger: 200
+Pizza: 500
+Pasta: 300
